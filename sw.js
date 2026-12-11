@@ -1,5 +1,5 @@
 // Blip service worker: app shell offline + cached map tiles.
-const V = 'blip-1.0.0';
+const V = 'blip-1.0.1';
 const SHELL = ['./', 'index.html', 'app.css', 'app.js', 'icons.js', 'style.js', 'ics.js', 'maplibre-gl.js', 'maplibre-gl.css',
   'bc-500.woff2', 'bc-600.woff2', 'bc-700.woff2', 'bc-800.woff2', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL))); self.skipWaiting(); });

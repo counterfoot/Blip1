@@ -38,7 +38,7 @@ button{cursor:pointer;border:0;background:none}
 .badge{display:inline-grid;place-items:center;border-radius:7px;flex:none;box-shadow:0 0 0 1.5px rgba(0,0,0,.25)}
 
 /* blips on the map */
-.blip{position:relative;cursor:pointer;filter:drop-shadow(0 2px 2px rgba(0,0,0,.3))}
+.blip{cursor:pointer;filter:drop-shadow(0 2px 2px rgba(0,0,0,.3))}
 .blip .badge{border:2px solid #fff;box-shadow:none}
 .blip::after{content:"";position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);border:6px solid transparent;border-top-color:#fff;border-bottom:0}
 .blip .cnt{position:absolute;right:-7px;top:-7px;background:var(--yellow);color:#111;font:700 12px/18px BC,sans-serif;min-width:18px;text-align:center;border-radius:9px;border:1.5px solid #111}
